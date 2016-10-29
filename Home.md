@@ -1,5 +1,4 @@
 Chen Meihan, Lanxiang Wang, Dickinson, Kelly S. Cheng, Xianqi
-
 1.project objective  and what you expect to see.
 The objective for this project is to connect the Raspberry Pi to the internet wirelessly. We expect the Raspberry Pi to be able to connect to the internet so we can find out information in the future.
 
@@ -9,7 +8,6 @@ Search for terminal and type screen /dev/cu.
 Raspberry pi log in. 
 Type cd /etc/wpa_supplicant/
 Need ssid and password
-
 
 3. setup procedure
 To set up for this project, we must first have the Raspeberry Pi ready to be connected to your computer at a later time. You will need to know the IP Address that you’re trying to connect to, so it would be ideal to have that information ready. After, you need to open the terminal window. You need to be able to see the file, so you enter in “cd /etc/wpa_supplicant/” and then you need to create a hashkey for tusecurewireless. 
